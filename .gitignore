@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# Deployment platform local directories
+.vercel/
+.netlify/
+
+# Build outputs & caches
+dist/
+build/
+.vite/
+coverage/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
